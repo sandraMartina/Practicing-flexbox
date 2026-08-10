@@ -1,0 +1,287 @@
+/* =========================
+   GENERAL
+   ========================= */
+
+.frog {
+    font-size: 50px;
+}
+
+
+/* =========================
+   JUSTIFY-CONTENT
+   ========================= */
+
+.pond1 {
+    display: flex;
+    justify-content: flex-end;
+    background-color: black;
+}
+
+.pond2 {
+    display: flex;
+    justify-content: center;
+    background-color: azure;
+}
+
+.pond3 {
+    display: flex;
+    justify-content: space-around;
+    background-color: aqua;
+}
+
+.pond4 {
+    display: flex;
+    justify-content: space-between;
+    background-color: lightcoral;
+}
+
+
+/* =========================
+   ALIGN-ITEMS
+   ========================= */
+
+.pond5 {
+    display: flex;
+    align-items: flex-end;
+    background-color: burlywood;
+}
+
+.pond6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blueviolet;
+}
+
+.pond7 {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    background-color: cadetblue;
+}
+
+
+/* =========================
+   FLEX-DIRECTION
+   ========================= */
+
+.pond8 {
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: lightpink;
+}
+
+.pond9 {
+    display: flex;
+    flex-direction: column;
+    background-color: lightgreen;
+}
+
+.pond10 {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    background-color: lightyellow;
+}
+
+.pond11 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background-color: lightgray;
+}
+
+.pond12 {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    background-color: rgb(238, 186, 241);
+}
+
+.pond13 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-end;
+    justify-content: center;
+    background-color: lightgoldenrodyellow;
+}
+
+
+/* =========================
+   ORDER
+   ========================= */
+
+.pond14 {
+    display: flex;
+    background-color: lightgreen;
+}
+
+.pond14 .frog1 {
+    order: 3;
+}
+
+.pond14 .frog2 {
+    order: 1;
+}
+
+.pond14 .frog3 {
+    order: 2;
+}
+
+
+/* =========================
+   FLEX-WRAP
+   ========================= */
+
+.pond18 {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: lightgreen;
+}
+
+
+/* =========================
+   FLEX-FLOW
+   ========================= */
+
+.pond20 {
+    display: flex;
+    flex-flow: column-reverse wrap;
+    background-color: lightseagreen;
+}
+
+
+/* =========================
+   ALIGN-CONTENT
+   ========================= */
+
+.pond21 {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    background-color: lightsalmon;
+}
+
+.pond22 {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-end;
+    background-color: lightblue;
+}
+
+.pond23 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+    align-content: center;
+    background-color: lightblue;
+}
+
+.pond24 {
+    display: flex;
+    flex-direction: column-reverse;
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    align-content: space-between;
+    background-color: lightblue;
+}
+
+
+/* =========================
+   ALIGN-SELF
+   ========================= */
+
+.pond25 {
+    display: flex;
+    align-items: flex-start;
+    background-color: lightseagreen;
+}
+
+.pond25 .special {
+    align-self: flex-end;
+}
+
+
+/* =========================
+   FLEX-GROW
+   ========================= */
+
+.pond26 {
+    display: flex;
+    background-color: lightpink;
+}
+
+.pond26 .grow {
+    flex-grow: 2;
+}
+
+
+/* =========================
+   FLEX-SHRINK
+   ========================= */
+
+.pond27 {
+    display: flex;
+    width: 300px;
+    background-color: lightblue;
+}
+
+.pond27 .frog {
+    width: 150px;
+}
+
+.pond27 .no-shrink {
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   FLEX-BASIS
+   ========================= */
+
+.pond28 {
+    display: flex;
+    background-color: lightyellow;
+}
+
+.pond28 .big {
+    flex-basis: 200px;
+}
+
+
+/* =========================
+   FLEX
+   ========================= */
+
+.pond29 {
+    display: flex;
+    background-color: lightsalmon;
+}
+
+.pond29 .bigger {
+    flex: 2;
+}
+
+
+/* =========================
+   GAP
+   ========================= */
+
+.pond30 {
+    display: flex;
+    gap: 50px;
+    background-color: lightgray;
+}
+
+
+/* =========================
+   ROW-GAP / COLUMN-GAP
+   ========================= */
+
+.pond31 {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+    column-gap: 60px;
+    background-color: lightcyan;
+}
