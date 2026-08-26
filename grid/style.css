@@ -1,0 +1,67 @@
+
+.nav-menu-inicio{
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 20px;
+}
+.nav-menu-inicio{
+    background-color: rgb(80, 13, 26);
+}
+
+.nav-menu-inicio a{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#active{
+    height:20px;
+    padding:0  0px 6px;
+    border-bottom: 3px solid white;
+}
+
+.img-big{
+    width: 100%;
+    text-align: center;
+}
+
+.img-big h3, .img-big p{
+    margin: 0%;
+}
+
+.big-img{
+    width: 100%;         /* image stretches to fill that full-width container */
+    height: 500px;        /* pick a fixed, reasonable height — this is what stops it being "huge" */
+    /*object-fit: cover;     crops the image to fill that 400px box without distorting/stretching it */
+    /*object-position: center;  keeps the crop centered — change to e.g. "center 30%" if the interesting part gets cut off */
+    /*display: block;               removes tiny gap under the image */
+}
+
+.gray{
+    color: grey;
+}
+
+.cifras{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+    padding: 30px;
+}
+
+.childs h2, .childs p{
+    margin: 0%;
+}
+
+.types-dance{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.img-types{
+    width: 100%;
+    height: 500px;
+}
