@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grid Garden Solutions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Grid Garden Solutions</h1>
+
+<!-- ===== LEVEL 1 ===== -->
+<div class="level">
+  <h2>Level 1 — grid-column-start</h2>
+  <p>Grid lines are numbered starting at 1. Line 3 is the boundary before column 3, so grid-column-start: 3 moves the water there.</p>
+
+  <div class="garden">
+    <div class="cell"></div><div class="cell"></div><div class="cell water" id="water-1"></div><div class="cell"></div><div class="cell"></div>
+    <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+    <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+    <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+    <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+  </div>
+
+  <div class="code">#garden {display: grid;
+  <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+  <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+}
+
+#water-1 {
+  <span class="prop">grid-column-start</span>: <span class="val">3</span>;
+}</div>
+</div>
+
+<!-- ===== LEVEL 2 (copy this block for your next level) ===== -->
+<!--
+<div class="level">
+  <h2>Level 2 — ...</h2>
+  <p>Short explanation of what this level teaches.</p>
+
+  <div class="garden">
+    ... 25 .cell divs, give the water one the class="cell water" id="water-2" ...
+  </div>
+
+  <div class="code">...</div>
+</div>
+-->
+<!-- ===== LEVEL 2 (copy this block for your next level) ===== -->
+
+<div class="level">
+        <h2>Level 2 — ...</h2>
+        <p>In this level we need to move our poison to the end, but using grid-column-start.</p>
+
+        <div class="garden">
+            <div class="cell"></div><div class="cell"></div><div class="cell water" id="poison"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #poison {
+            <span class="prop">grid-column-start</span>: <span class="val">5</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 3 — ...</h2>
+        <p>with grid-column-start. what we do is using the column, but instead of wasting spaces, we can uses both
+            Note that the carrots start at the 1st vertical grid line and end at the 4th.
+        </p>
+
+        <div class="garden">
+            <div class="cell water" id="water-3"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-3 {
+            <span class="prop">grid-column-start</span>: <span class="val">1</span>;
+            <span class="prop">grid-column-end</span>: <span class="val">4</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 4 — ...</h2>
+        <p>In this case we can asume that grid-column-start and grid-column-end can mixed and have the result that we need, 
+            When pairing grid-column-start and grid-column-end, you might assume that the end value has to be greater than the start value. But this turns out not the case!.
+        </p>
+
+        <div class="garden">
+            <div class="cell water" id="water-4"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-4 {
+            <span class="prop">grid-column-start</span>: <span class="val">5</span>;
+            <span class="prop">grid-column-end</span>: <span class="val">2</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 5 — ...</h2>
+        <p>In this one we can use negatives values using the column end and start:
+            If you want to count grid lines from the right instead of the left, 
+            you can give grid-column-start and grid-column-end negative values. 
+            For example, you can set it to -1 to specify the first grid line from 
+            the right.
+            
+        </p>
+
+        <div class="garden">
+            <div class="cell water" id="water-5"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-5 {
+            <span class="prop">grid-column-start</span>: <span class="val">1</span>;
+            <span class="prop">grid-column-end</span>: <span class="val">-2</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 6 — ...</h2>
+        <p>In this one we Now trying setting grid-column-start to a negative value.
+            
+        </p>
+
+        <div class="garden">
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell water" id="water-6"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-6 {
+            <span class="prop">grid-column-start</span>: <span class="val">-3</span>;
+        }</div>
+</div>
+
+
+<div class="level">
+        <h2>Level 7 — ...</h2>
+        <p>Instead of defining a grid item based on the start and end 
+            positions of the grid lines, you can define it based on 
+            your desired column width using the <i><b>span</b></i> keyword.
+            Keep in mind that span only works with positive values.
+            
+        </p>
+
+        <div class="garden">
+            <div class="cell water" id="water-7"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-7 {
+            <span class="prop">grid-column-start</span>: <span class="val"> 2</span>;
+            <span class="prop">grid-column-end</span>: <span class="val"> span 2</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 8 — ...</h2>
+        <p>Try using grid-column-end with the span keyword again.</p>
+
+        <div class="garden">
+            <div class="cell water" id="water-8"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-8 {
+            <span class="prop">grid-column-start</span>: <span class="val"> 1</span>;
+            <span class="prop">grid-column-end</span>: <span class="val"> span 5</span>;
+        }</div>
+</div>
+
+
+<div class="level">
+        <h2>Level 9 — ...</h2>
+        <p>You can also use the span keyword with grid-column-start to set your item's width relative to the end position.</p>
+
+        <div class="garden">
+            
+            <div class="cell"></div>
+            <div class="cell water" id="water-9"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-9 {
+            <span class="prop">grid-column-start</span>: <span class="val">span 3</span>;
+            <span class="prop">grid-column-end</span>: <span class="val">6</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 10 — ...</h2>
+        <p>Typing both grid-column-start and grid-column-end every time can get tiring. Fortunately, grid-column is a shorthand property that can accept both values at once, separated by a slash.
+
+For example, grid-column: 4 / 6; will set the grid item to start on the 2nd vertical grid line and end on the 4th grid line.</p>
+
+        <div class="garden">
+            
+            <div class="cell"></div> 
+            <div class="cell water" id="water-10"></div>                       
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-10 {
+            <span class="prop">grid-column</span>: <span class="val"> 4 / 6</span>;
+        }</div>
+</div>
+
+
+<div class="level">
+        <h2>Level 11 — ...</h2>
+        <p>Try using grid-column to water these carrots. 
+            The span keyword also works with this shorthand
+            property so give it a try!</p>
+
+        <div class="garden">
+            <div class="cell water" id="water-11"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-11 {
+            <span class="prop">grid-column</span>: <span class="val"> 3 / 5</span>;
+        }</div>
+</div>
+
+
+
+<div class="level">
+        <h2>Level 12 — ...</h2>
+        <p>One of the things that sets CSS grids apart from flexbox is that you can 
+            easily position items in two dimensions: columns and rows. 
+            grid-row-start works much like grid-column-start except 
+            along the vertical axis.!</p>
+
+        <div class="garden">
+            <div class="cell water" id="water-12"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-12 {
+            <span class="prop">grid-row-start</span>: <span class="val"> 3</span>;
+        }</div>
+</div>
+
+
+<div class="level">
+        <h2>Level 13 — ...</h2>
+        <p>Now give the shorthand property grid-row a try.</p>
+
+        <div class="garden">
+            <div class="cell water" id="water-13"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-13 {
+            <span class="prop">grid-row</span>: <span class="val"> span 3 / 6</span>;
+        }</div>
+</div>
+
+
+<div class="level">
+        <h2>Level 14 — ...</h2>
+        <p>Use grid-column and grid-row at the same time to set position in both dimensions.</p>
+
+        <div class="garden">
+            <div class="cell water" id="poison2"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #poison2 {
+            <span class="prop">grid-column-end</span>: <span class="val">3</span>;
+            <span class="prop">grid-row-start</span>: <span class="val">5</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 15 — ...</h2>
+        <p>You can also use grid-column and grid-row together to span larger areas 
+            within the grid. Give it a try!
+        </p>
+
+        <div class="garden">
+            <div class="cell water" id="water-15"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-15 {
+            <span class="prop">grid-column</span>: <span class="val">span 4 / 6;</span>;
+            <span class="prop">grid-row</span>: <span class="val">span 5 / 6</span>;
+        }</div>
+</div>
+
+
+<div class="level">
+        <h2>Level 16 — ...</h2>
+        <p>If typing out both grid-column and grid-row is too much for you, 
+            there's yet another shorthand for that. grid-area accepts 
+            four values separated by slashes: grid-row-start, 
+            grid-column-start, grid-row-end, followed by grid-column-end.
+            One example of this would be grid-area: 1 / 2 / 4 / 6;.!
+        </p>
+
+        <div class="garden">
+            <div class="cell water" id="water-16"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-14 {
+            <span class="prop">grid-area</span>: <span class="val">1 / 2 / 4 / 6 ;</span>;
+        }</div>
+</div>
+
+<div class="level">
+        <h2>Level 17 — ...</h2>
+        <p>How about multiple items? You can overlap them without any trouble. 
+            Use grid-area to define a second area that covers all of the space!
+        </p>
+
+        <div class="garden">
+            <div class="cell water" id="water-17"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+        </div>
+
+        <div class="code">#garden {display: grid;
+            <span class="prop">grid-template-columns</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            <span class="prop">grid-template-rows</span>: <span class="val">20% 20% 20% 20% 20%</span>;
+            }
+
+            #water-17 {
+            <span class="prop">grid-area</span>: <span class="val">1 / 2 / 4 / 6 ;</span>;
+        }</div>
+</div>
+
+
+</body>
+</html>
